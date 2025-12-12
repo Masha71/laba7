@@ -1,0 +1,17 @@
+ps aux
+pstree
+pstree -p
+top
+ps aux --sort=-%cpu | head -n 6
+ps -fLC all
+top
+lsof -u ubuntu
+free -h
+df -h
+ls -l /proc/1
+cat /proc/cpuinfo
+cat /proc/modules
+ls -l > list_of_files.txt
+echo "Это моя сессия" >> list_of_files.txt
+
+
